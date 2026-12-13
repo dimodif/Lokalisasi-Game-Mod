@@ -30,7 +30,7 @@ Kumpulan mod lokalisasi dan terjemahan Bahasa Indonesia untuk berbagai game PC d
 | **Xenoblade Chronicles 3 – Nintendo Switch 2 Edition** | Switch 2 | `v1.0.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/xc3) |
 | **Donkey Kong Bananza** | Switch 2 | `v1.0.1` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/dk) |
 | **Splatoon Raiders** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/splatoon) |
-| **Pokemon Pokopia – Nintendo Switch 2 Edition** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/poko) |
+| **Pokemon Pokopia** | Switch 2 | `v3.0` | 🟢 UPDATE | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/poko) |
 | **Xenoblade Chronicles 2 – Nintendo Switch 2 Edition** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/xc2) |
 | **The Legend of Zelda: Ocarina of Time** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/oot) |
 | **Fire Emblem: Fortune's Weave** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/fefw) |
