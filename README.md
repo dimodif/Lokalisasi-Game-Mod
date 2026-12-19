@@ -27,7 +27,7 @@ Kumpulan mod lokalisasi dan terjemahan Bahasa Indonesia untuk berbagai game PC d
 
 | Nama Game | Platform | Versi Mod | Status Terjemahan | Link Folder |
 | :--- | :--- | :--- | :--- | :--- |
-| **Grand Theft Auto VI - XBOX Series** | XBOX SERIES | `v1.0.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/gta6) |
+| **Grand Theft Auto VI - XBOX Series** | XBOX SERIES | `v1.0.1` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/gta6) |
 | **Xenoblade Chronicles 3 – Nintendo Switch 2 Edition** | Switch 2 | `v1.0.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/xc3) |
 | **Donkey Kong Bananza** | Switch 2 | `v1.0.1` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/dk) |
 | **Splatoon Raiders** | Switch 2 | `v1.0` | 🟢 Selesai | [Buka Link](https://github.com/dimodif/Lokalisasi-Game-Mod/releases/tag/splatoon) |
